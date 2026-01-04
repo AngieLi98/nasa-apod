@@ -1,0 +1,191 @@
+/* ===== FONDO GENERAL ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #33265e, #12263f);
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.main-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+
+}
+
+/* ===== CARD PRINCIPAL ===== */
+.apod-card {
+  width: 90%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: 0.3s ease;
+  color: #d0d0ff;
+}
+
+.apod-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(243, 129, 129, 0.45);
+}
+
+.apod-card h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.apod-card h2 {
+  font-size: 1.2rem;
+  color: #dcdcff;
+  margin-bottom: 20px;
+}
+
+#imagen-dia {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 8px;
+}
+
+#imagen-dia:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(243, 129, 129, 0.45);
+}
+
+/* ===== BOTÓN GUARDAR FAVORITOS ===== */
+.btn-fav {
+  background: linear-gradient(90deg, #6736ff, #3b9bff);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.btn-fav:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+  box-shadow: 0 15px 35px rgba(243, 129, 129, 0.45);
+}
+
+#btnBorrarTodo, .btnEliminar {
+    background: linear-gradient(90deg, #ff8636, #ff3b3b);
+    color: white;
+    margin-top: 1.25rem;
+    padding: 10px 15px;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#btnBorrarTodo:hover, .btnEliminar:hover {
+    background: linear-gradient(90deg, #f86300, #ff0000);
+}
+
+/* ===== FECHA ===== */
+.date-picker-box {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.date-picker-box input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #c9c9ff;
+  background: #ffffff;
+  color: #000000;
+  font-size: 1rem;
+  width: 250px;
+  text-align: center;
+}
+.date-picker-box input:hover{
+  box-shadow: 0 15px 35px rgba(243, 129, 129, 0.45);
+}
+/* ===== FAVORITOS SECTION ===== */
+/* CONTENEDOR GENERAL */
+.favoritos-section {
+  padding: 30px;
+  background: rgba(36, 36, 65, 0.65);
+  backdrop-filter: blur(10px);
+  margin-top: 30px;
+  color: #d0d0ff;
+  text-align: center;
+}
+
+.favoritos-section h3 {
+  text-align: center;
+  margin-bottom: 1.25rem;
+  color: #dedcff;
+  font-size: 1.8rem;
+}
+
+/* FLEX DE FAVORITOS */
+.favoritos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  justify-content: center;
+}
+
+/* CARD */
+.favoritos > div {
+  background: rgba(255, 255, 255, 0.205);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  width: calc(25% - 20px); /* 👈 4 cards en desktop */
+  min-width: 220px;
+}
+
+/* HOVER */
+.favoritos > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(243, 129, 129, 0.45);
+}
+
+.favoritos h3 {
+  font-size: 1.25rem;
+}
+
+.favoritos img {
+  width: 100%;
+  height: 180px;    
+  object-fit: cover; 
+  border-radius: 10px;
+}
+
+.favoritos p {
+  margin-top: 10px;
+  color: #d0d0ff;
+}
+
+@media (max-width: 1024px) {
+  .favoritos > div {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .favoritos > div {
+    width: 100%;
+  }
+}
+
+
+
+
